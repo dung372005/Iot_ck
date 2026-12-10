@@ -1,3 +1,6 @@
+<img width="2920" height="2308" alt="download" src="https://github.com/user-attachments/assets/f9f8d109-3a25-45c9-94d7-e707d2109849" />
+<img width="2920" height="2308" alt="download" src="https://github.com/user-attachments/assets/91243fa7-06e7-4960-9b1f-24f024d44bba" />
+<img width="2920" height="2308" alt="download" src="https://github.com/user-attachments/assets/b739739b-bc3a-4849-b604-e70b35437b2c" />
 # HỆ THỐNG QUẢN LÝ CHĂM SÓC THÚ CƯNG THÔNG MINH
 ## NGUYỄN TIẾN DŨNG - 23001586
 ## Cấu trúc dự án và cách chạy
@@ -135,7 +138,7 @@ Mô hình gồm hai chuồng độc lập để trình diễn giám sát hiện 
 
 **Hình 10.** Mô hình hai chuồng với cảm biến, quạt và cơ cấu xả thức ăn.
 
-<img src="images/results/mach-dieu-khien.webp" alt="Mạch điều khiển ESP32 trên breadboard" width="380" />
+<img src="https://github.com/user-attachments/assets/455dc5fe-44a0-42d6-9e83-1c1e5f0b2e43" alt="Mạch điều khiển ESP32 trên breadboard" width="380" />
 
 **Hình 11.** Mạch nguyên mẫu gồm ESP32 DevKit V1, breadboard, các module relay và cụm nguồn.
 
