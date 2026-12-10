@@ -188,11 +188,12 @@ Dự án đã xây dựng mô hình quản lý hai chuồng và tích hợp ESP3
 - **Mở rộng vận hành:** Lưu lịch sử dài hạn, phân quyền dashboard và cấu hình quyền MQTT theo thiết bị khi triển khai nhiều chuồng.
 
 ### 11. Tài liệu tham khảo
-### 12. Video demo
-**Video demno
 
 1. Random Nerd Tutorials, [ESP32 MQTT Publish/Subscribe with Node-RED](https://randomnerdtutorials.com/)
 2. Hackaday.io, [Project Aura: Open-Source ESP32 Air Quality](https://hackaday.io/)
 3. Wokwi – [ESP32 Simulator](https://wokwi.com/)
 4. [Node-RED Documentation](https://nodered.org/docs/)
 5. [NewPing Library](https://bitbucket.org/teckel12/arduino-new-ping/wiki/Home) - Thư viện hỗ trợ non-blocking cho cảm biến siêu âm.
+
+### 12. Video demo
+**Video demno
