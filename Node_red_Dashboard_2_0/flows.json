@@ -1,0 +1,797 @@
+[
+  {
+    "id": "a201000000000001",
+    "type": "tab",
+    "label": "Pet Hotel · ESP32",
+    "disabled": false,
+    "info": "ESP32 hai chuồng qua EMQX Cloud"
+  },
+  {
+    "id": "a202000000000001",
+    "type": "tab",
+    "label": "Pet Hotel · 5 trang",
+    "disabled": false,
+    "info": "ESP32 hai chuồng qua EMQX Cloud"
+  },
+  {
+    "id": "a201000000000010",
+    "type": "ui-base",
+    "name": "Pet Hotel",
+    "path": "/pet-hotel",
+    "appIcon": "",
+    "includeClientData": true,
+    "acceptsClientConfig": [
+      "ui-template"
+    ],
+    "showPathInSidebar": false,
+    "headerContent": "page",
+    "navigationStyle": "default",
+    "titleBarStyle": "default",
+    "showReconnectNotification": true,
+    "notificationDisplayTime": 3,
+    "showDisconnectNotification": true,
+    "allowInstall": true
+  },
+  {
+    "id": "a201000000000013",
+    "type": "ui-theme",
+    "name": "Pet Hotel",
+    "colors": {
+      "surface": "#ffffff",
+      "primary": "#226274",
+      "bgPage": "#eef3f5",
+      "groupBg": "#ffffff",
+      "groupOutline": "#d6e1e5"
+    },
+    "sizes": {
+      "density": "default",
+      "pagePadding": "12px",
+      "groupGap": "12px",
+      "groupBorderRadius": "8px",
+      "widgetGap": "12px"
+    }
+  },
+  {
+    "id": "a201000000000011",
+    "type": "ui-page",
+    "name": "Giám sát",
+    "ui": "a201000000000010",
+    "path": "/giam-sat",
+    "icon": "home",
+    "layout": "grid",
+    "theme": "a201000000000013",
+    "breakpoints": [
+      {
+        "name": "Default",
+        "px": "0",
+        "cols": "3"
+      },
+      {
+        "name": "Tablet",
+        "px": "576",
+        "cols": "6"
+      },
+      {
+        "name": "Desktop",
+        "px": "1024",
+        "cols": "12"
+      }
+    ],
+    "order": 1,
+    "className": "",
+    "visible": true,
+    "disabled": false
+  },
+  {
+    "id": "a201000000000012",
+    "type": "ui-group",
+    "name": "Hai chuồng",
+    "page": "a201000000000011",
+    "width": "12",
+    "height": "1",
+    "order": 1,
+    "showTitle": false,
+    "className": "",
+    "visible": "true",
+    "disabled": "false",
+    "groupType": "default"
+  },
+  {
+    "id": "a202000000000013",
+    "type": "ui-theme",
+    "name": "Pet Hotel",
+    "colors": {
+      "surface": "#ffffff",
+      "primary": "#1d6154",
+      "bgPage": "#eef4f2",
+      "groupBg": "#ffffff",
+      "groupOutline": "#dbe8e3"
+    },
+    "sizes": {
+      "density": "default",
+      "pagePadding": "12px",
+      "groupGap": "12px",
+      "groupBorderRadius": "8px",
+      "widgetGap": "12px"
+    }
+  },
+  {
+    "id": "a202000000000103",
+    "type": "ui-page",
+    "name": "HOME",
+    "ui": "a201000000000010",
+    "path": "/home",
+    "icon": "home",
+    "layout": "grid",
+    "theme": "a202000000000013",
+    "breakpoints": [
+      {
+        "name": "Default",
+        "px": "0",
+        "cols": "3"
+      },
+      {
+        "name": "Tablet",
+        "px": "576",
+        "cols": "6"
+      },
+      {
+        "name": "Desktop",
+        "px": "1024",
+        "cols": "12"
+      }
+    ],
+    "order": 1,
+    "className": "",
+    "visible": true,
+    "disabled": false
+  },
+  {
+    "id": "a202000000000104",
+    "type": "ui-group",
+    "name": "HOME",
+    "page": "a202000000000103",
+    "width": "12",
+    "height": "1",
+    "order": 1,
+    "showTitle": false,
+    "className": "",
+    "visible": "true",
+    "disabled": "false",
+    "groupType": "default"
+  },
+  {
+    "id": "a202000000000106",
+    "type": "ui-page",
+    "name": "Hệ thống giám sát",
+    "ui": "a201000000000010",
+    "path": "/moi-truong",
+    "icon": "chart-line",
+    "layout": "grid",
+    "theme": "a202000000000013",
+    "breakpoints": [
+      {
+        "name": "Default",
+        "px": "0",
+        "cols": "3"
+      },
+      {
+        "name": "Tablet",
+        "px": "576",
+        "cols": "6"
+      },
+      {
+        "name": "Desktop",
+        "px": "1024",
+        "cols": "12"
+      }
+    ],
+    "order": 2,
+    "className": "",
+    "visible": true,
+    "disabled": false
+  },
+  {
+    "id": "a202000000000107",
+    "type": "ui-group",
+    "name": "Hệ thống giám sát",
+    "page": "a202000000000106",
+    "width": "12",
+    "height": "1",
+    "order": 1,
+    "showTitle": false,
+    "className": "",
+    "visible": "true",
+    "disabled": "false",
+    "groupType": "default"
+  },
+  {
+    "id": "a202000000000109",
+    "type": "ui-page",
+    "name": "LED",
+    "ui": "a201000000000010",
+    "path": "/led",
+    "icon": "lightbulb-outline",
+    "layout": "grid",
+    "theme": "a202000000000013",
+    "breakpoints": [
+      {
+        "name": "Default",
+        "px": "0",
+        "cols": "3"
+      },
+      {
+        "name": "Tablet",
+        "px": "576",
+        "cols": "6"
+      },
+      {
+        "name": "Desktop",
+        "px": "1024",
+        "cols": "12"
+      }
+    ],
+    "order": 3,
+    "className": "",
+    "visible": true,
+    "disabled": false
+  },
+  {
+    "id": "a202000000000110",
+    "type": "ui-group",
+    "name": "LED",
+    "page": "a202000000000109",
+    "width": "12",
+    "height": "1",
+    "order": 1,
+    "showTitle": false,
+    "className": "",
+    "visible": "true",
+    "disabled": "false",
+    "groupType": "default"
+  },
+  {
+    "id": "a202000000000112",
+    "type": "ui-page",
+    "name": "Quạt",
+    "ui": "a201000000000010",
+    "path": "/quat",
+    "icon": "fan",
+    "layout": "grid",
+    "theme": "a202000000000013",
+    "breakpoints": [
+      {
+        "name": "Default",
+        "px": "0",
+        "cols": "3"
+      },
+      {
+        "name": "Tablet",
+        "px": "576",
+        "cols": "6"
+      },
+      {
+        "name": "Desktop",
+        "px": "1024",
+        "cols": "12"
+      }
+    ],
+    "order": 4,
+    "className": "",
+    "visible": true,
+    "disabled": false
+  },
+  {
+    "id": "a202000000000113",
+    "type": "ui-group",
+    "name": "Quạt",
+    "page": "a202000000000112",
+    "width": "12",
+    "height": "1",
+    "order": 1,
+    "showTitle": false,
+    "className": "",
+    "visible": "true",
+    "disabled": "false",
+    "groupType": "default"
+  },
+  {
+    "id": "a202000000000115",
+    "type": "ui-page",
+    "name": "FOOD",
+    "ui": "a201000000000010",
+    "path": "/food",
+    "icon": "food-drumstick-outline",
+    "layout": "grid",
+    "theme": "a202000000000013",
+    "breakpoints": [
+      {
+        "name": "Default",
+        "px": "0",
+        "cols": "3"
+      },
+      {
+        "name": "Tablet",
+        "px": "576",
+        "cols": "6"
+      },
+      {
+        "name": "Desktop",
+        "px": "1024",
+        "cols": "12"
+      }
+    ],
+    "order": 5,
+    "className": "",
+    "visible": true,
+    "disabled": false
+  },
+  {
+    "id": "a202000000000116",
+    "type": "ui-group",
+    "name": "FOOD",
+    "page": "a202000000000115",
+    "width": "12",
+    "height": "1",
+    "order": 1,
+    "showTitle": false,
+    "className": "",
+    "visible": "true",
+    "disabled": "false",
+    "groupType": "default"
+  },
+  {
+    "id": "a201000000000004",
+    "type": "mqtt in",
+    "z": "a201000000000001",
+    "name": "Đọc hotel/#",
+    "topic": "hotel/#",
+    "qos": "1",
+    "datatype": "utf8",
+    "broker": "a201000000000002",
+    "nl": false,
+    "rap": false,
+    "rh": 0,
+    "inputs": 0,
+    "x": 135,
+    "y": 80,
+    "wires": [
+      [
+        "a201000000000008"
+      ]
+    ]
+  },
+  {
+    "id": "a201000000000006",
+    "type": "status",
+    "z": "a201000000000001",
+    "name": "Kết nối broker",
+    "scope": [
+      "a201000000000004"
+    ],
+    "x": 135,
+    "y": 140,
+    "wires": [
+      [
+        "a201000000000008"
+      ]
+    ]
+  },
+  {
+    "id": "a201000000000007",
+    "type": "inject",
+    "z": "a201000000000001",
+    "name": "Kiểm tra mất kết nối",
+    "props": [
+      {
+        "p": "topic",
+        "vt": "str"
+      }
+    ],
+    "repeat": "5",
+    "crontab": "",
+    "once": true,
+    "onceDelay": 1,
+    "topic": "dashboard/tick",
+    "x": 145,
+    "y": 200,
+    "wires": [
+      [
+        "a201000000000008"
+      ]
+    ]
+  },
+  {
+    "id": "a201000000000008",
+    "type": "function",
+    "z": "a201000000000001",
+    "name": "Trạng thái, biểu đồ, nhật ký",
+    "func": "const model = context.get(\"model\") || {\n    broker: false, announced: false, lastLive: 0,\n    env: null, cages: {}, samples: [], events: [], seq: 0\n};\nconst now = Date.now();\nconst online = () => model.broker && model.announced && model.lastLive > 0 && now - model.lastLive < 18000;\nconst markStale = () => {\n    model.lastLive = 0;\n    Object.values(model.cages).forEach(cage => { cage.fresh = false; });\n};\nconst log = text => {\n    model.events.unshift({id: ++model.seq, t: now, text});\n    model.events = model.events.slice(0, 60);\n};\n\nif (msg.topic === \"dashboard/command\") {\n    const {cage, device, value} = msg.payload || {};\n    if (!online() || !model.cages[cage]?.fresh || ![1, 2].includes(cage) ||\n        ![\"fan\", \"light\"].includes(device) || ![0, 1].includes(value)) return null;\n    return [null, {\n        topic: \"hotel/cage/\" + cage + \"/cmd\",\n        payload: JSON.stringify({[device]: value}),\n        qos: 0, retain: false\n    }];\n}\n\nif (msg.status) {\n    model.broker = msg.status.fill === \"green\";\n    if (!model.broker) {\n        model.announced = false;\n        markStale();\n    }\n} else if (msg.topic === \"hotel/status\") {\n    model.announced = msg.payload === \"online\";\n    if (!model.announced) markStale();\n} else if (msg.topic === \"hotel/env\" || /^hotel\\/cage\\/[12]\\/status$/.test(msg.topic || \"\")) {\n    let sample;\n    try { sample = JSON.parse(msg.payload); } catch { return null; }\n    if (!sample || typeof sample !== \"object\" || Array.isArray(sample)) return null;\n    if (!msg.retain && model.broker && model.announced) {\n        if (model.lastLive && now - model.lastLive >= 18000) markStale();\n        model.lastLive = now;\n    }\n    if (msg.topic === \"hotel/env\") {\n        if (!msg.retain) {\n            if (sample.mq_alarm === true && model.env?.mq_alarm !== true) log(\"MQ vượt ngưỡng · kiểm tra khu vực chung\");\n            if (sample.mq_alarm === false && model.env?.mq_alarm === true) log(\"MQ đã xuống dưới ngưỡng cảnh báo\");\n            const {temperature, humidity, mq_raw} = sample;\n            model.samples.push({t: now, temperature, humidity, mq_raw});\n            model.samples = model.samples.slice(-120);\n        }\n        model.env = sample;\n    } else {\n        const cage = Number(msg.topic.split(\"/\")[2]);\n        const before = model.cages[cage];\n        if (!msg.retain && before?.boot_id === sample.boot_id &&\n            Number.isInteger(before?.feed_count) && Number.isInteger(sample.feed_count) &&\n            sample.feed_count > before.feed_count) {\n            log(\"Chuồng \" + cage + \" vừa xả thức ăn (\" + (sample.feed_count - before.feed_count) + \" lần)\");\n        }\n        model.cages[cage] = {...sample, fresh: !msg.retain && model.announced};\n    }\n}\n\nif (!online() && model.lastLive && now - model.lastLive >= 18000) markStale();\ncontext.set(\"model\", model);\nreturn [{payload:{\n    online: online(), env: model.env, cages: model.cages, samples: model.samples, events: model.events\n}}, null];\n",
+    "outputs": 2,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 410,
+    "y": 130,
+    "wires": [
+      [
+        "a201000000000009"
+      ],
+      [
+        "a201000000000005"
+      ]
+    ]
+  },
+  {
+    "id": "a201000000000009",
+    "type": "ui-template",
+    "z": "a201000000000001",
+    "group": "a201000000000012",
+    "page": "",
+    "ui": "",
+    "name": "Bảng điều khiển hai chuồng",
+    "order": 1,
+    "width": "12",
+    "height": "0",
+    "head": "",
+    "format": "<template>\n  <section class=\"hotel\">\n    <header><h2>Giám sát chuồng thú cưng</h2>\n      <strong :class=\"data.online ? 'online' : 'offline'\">{{ data.online ? 'ESP32 online' : 'ESP32 offline' }}</strong>\n    </header>\n    <div class=\"cages\">\n      <article v-for=\"id in [1, 2]\" :key=\"id\" class=\"card\" :class=\"status(id).color\">\n        <h3>Chuồng {{ id }}</h3>\n        <strong>{{ status(id).label }}</strong>\n        <p>Khoảng cách {{ formatReading(data.cages?.[id]?.distance_cm, 'cm') }}</p>\n        <p>{{ feedText(data.cages?.[id]) }}</p>\n        <p>Số lần servo đã xả từ lúc khởi động {{ formatReading(data.cages?.[id]?.feed_count, 'lần') }}</p>\n        <div class=\"controls\">\n          <label v-for=\"control in controls\" :key=\"control.key\">\n            <input type=\"checkbox\" role=\"switch\" :checked=\"data.cages?.[id]?.[control.key] === true\"\n                   :disabled=\"!data.online || !data.cages?.[id]?.fresh\"\n                   @change=\"switchOutput($event, id, control.key)\">\n            {{ control.label }}\n          </label>\n        </div>\n      </article>\n    </div>\n    <h3>Môi trường chung</h3>\n    <p>{{ airStatus }}</p>\n    <div class=\"plots\">\n      <article v-for=\"metric in metrics\" :key=\"metric.key\" class=\"card metric\">\n        <div>{{ metric.label }}</div>\n        <strong>{{ formatReading(data.env?.[metric.key], metric.unit) }}</strong>\n        <svg viewBox=\"0 0 280 105\" role=\"img\" :aria-label=\"'Đồ thị ' + metric.label\">\n          <path d=\"M 36 8 V 83 H 276\" fill=\"none\" stroke=\"#a0a9b0\"></path>\n          <text x=\"32\" y=\"13\" text-anchor=\"end\">{{ metric.max }}</text>\n          <text x=\"32\" y=\"84\" text-anchor=\"end\">0</text>\n          <polyline v-for=\"(line, i) in lines(metric)\" :key=\"i\" :points=\"line\"\n                    fill=\"none\" stroke=\"#226274\" stroke-width=\"2\"></polyline>\n          <text x=\"36\" y=\"100\">{{ firstTime }}</text>\n          <text x=\"276\" y=\"100\" text-anchor=\"end\">{{ lastTime }}</text>\n        </svg>\n      </article>\n    </div>\n    <button type=\"button\" :disabled=\"!(data.samples || []).length\" @click=\"downloadCsv\">Tải lịch sử môi trường CSV</button>\n    <h3>Nhật ký sự kiện</h3>\n    <ul class=\"events\" v-if=\"data.events?.length\">\n      <li v-for=\"entry in data.events\" :key=\"entry.id\">{{ time(entry.t) }} · {{ entry.text }}</li>\n    </ul>\n    <p v-else>Chưa có sự kiện.</p>\n  </section>\n</template>\n<script>\nexport default {\n  data() {\n    return {\n      controls: [{key:'fan',label:'Quạt'}, {key:'light',label:'Đèn'}],\n      metrics: [\n        {key:'temperature',label:'Nhiệt độ',unit:'°C',max:60},\n        {key:'humidity',label:'Độ ẩm',unit:'%RH',max:100},\n        {key:'mq_raw',label:'MQ',unit:'ADC',max:4095}\n      ]\n    }\n  },\n  computed: {\n    data() { return this.msg?.payload || {} },\n    firstTime() { return this.time(this.data.samples?.[0]?.t) },\n    lastTime() { const a = this.data.samples || []; return this.time(a[a.length - 1]?.t) },\n    airStatus() {\n      const e = this.data.env\n      if (!this.data.online || !e) return 'Đang chờ dữ liệu môi trường'\n      if (!e.mq_ready) return 'MQ đang làm nóng'\n      if (!e.mq_alert_enabled) return 'MQ đang ghi ADC thô · Chưa cài ngưỡng cảnh báo'\n      return e.mq_alarm ? 'MQ vượt ngưỡng · Kiểm tra và vệ sinh khu vực chung' : 'MQ dưới ngưỡng đã cài'\n    }\n  },\n  methods: {\n    status(id) {\n      const cage = this.data.cages?.[id]\n      if (!this.data.online || !cage?.fresh) return {color:'unknown',label:'Chưa có trạng thái mới'}\n      if (this.data.env?.mq_alarm) return {color:'warning',label:'Kiểm tra môi trường chung'}\n      if (cage.occupied === true) return {color:'occupied',label:'Có thú cưng'}\n      if (cage.occupied === false) return {color:'empty',label:'Trống'}\n      return {color:'unknown',label:'HC-SR04 chưa có phép đo hợp lệ'}\n    },\n    feedText(cage) {\n      if (!this.data.online || !cage?.fresh) return 'Đang chờ trạng thái máng'\n      if (cage.feeding) return 'Đang mở máng'\n      return cage.near_bowl ? 'IR phát hiện vật gần máng' : 'Máng đang đóng'\n    },\n    time(t) { return Number.isFinite(t) ? new Date(t).toLocaleTimeString('vi-VN') : '' },\n    formatReading(n, unit) { return Number.isFinite(n) ? n.toLocaleString('vi-VN', {maximumFractionDigits:1}) + ' ' + unit : '—' },\n    switchOutput(event, id, key) {\n      const on = event.target.checked\n      event.target.checked = this.data.cages?.[id]?.[key] === true\n      this.send({payload:{cage:id, device:key, value:Number(on)}})\n    },\n    lines(metric) {\n      const samples = this.data.samples || []\n      if (!samples.length) return []\n      const start = samples[0].t\n      const end = samples[samples.length - 1].t\n      const segments = []\n      let points = []\n      let previousTime\n      for (const row of samples) {\n        const value = row[metric.key]\n        if (!Number.isFinite(value) || (previousTime && row.t - previousTime > 15000)) {\n          if (points.length) segments.push(points.join(' '))\n          points = []\n        }\n        if (Number.isFinite(value)) {\n          const x = 36 + 238 * (row.t - start) / Math.max(1, end - start)\n          const y = 82 - 72 * Math.max(0, Math.min(value, metric.max)) / metric.max\n          points.push(x.toFixed(1) + ',' + y.toFixed(1))\n        }\n        previousTime = row.t\n      }\n      if (points.length) segments.push(points.join(' '))\n      return segments\n    },\n    downloadCsv() {\n      const rows = ['timestamp_iso,temperature_c,humidity_rh,mq_raw']\n      for (const row of this.data.samples || []) {\n        rows.push([new Date(row.t).toISOString(), row.temperature ?? '', row.humidity ?? '', row.mq_raw ?? ''].join(','))\n      }\n      const url = URL.createObjectURL(new Blob([rows.join('\\n')], {type:'text/csv;charset=utf-8'}))\n      const anchor = document.createElement('a')\n      anchor.href = url\n      anchor.download = 'pet-hotel-env.csv'\n      anchor.click()\n      setTimeout(() => URL.revokeObjectURL(url), 1000)\n    }\n  }\n}\n</script>\n<style>\n.hotel { display:grid; gap:12px; padding:10px; }\n.hotel header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; }\n.hotel .online { color:#17603e; }.hotel .offline { color:#a32532; }\n.hotel .cages, .hotel .plots { display:grid; gap:12px; grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr)); }\n.hotel .card { border:1px solid #c6d4db; border-radius:8px; padding:12px; color:#172b35; background:#f7fafb; }\n.hotel .card.empty { background:#e0f4e7; }.hotel .card.occupied { background:#fbe5e6; }\n.hotel .card.warning { background:#fff1c9; }\n.hotel .controls { display:flex; gap:18px; margin-top:8px; }\n.hotel .controls label { display:flex; align-items:center; gap:6px; }\n.hotel .metric svg { display:block; width:100%; height:auto; }\n.hotel .metric svg text { font-size:9px; fill:#4e6068; }\n.hotel button { justify-self:start; border:1px solid #6393a0; border-radius:5px; padding:6px 10px; }\n.hotel button:disabled { opacity:.55; }\n.hotel .events { margin-left:20px; max-height:210px; overflow:auto; }\n</style>\n",
+    "noerr": 0,
+    "storeOutMessages": false,
+    "passthru": false,
+    "resendOnRefresh": false,
+    "templateScope": "local",
+    "className": "",
+    "x": 705,
+    "y": 80,
+    "wires": [
+      [
+        "a201000000000014"
+      ]
+    ]
+  },
+  {
+    "id": "a201000000000014",
+    "type": "change",
+    "z": "a201000000000001",
+    "name": "Chuyển lệnh từ dashboard",
+    "rules": [
+      {
+        "t": "set",
+        "p": "topic",
+        "pt": "msg",
+        "to": "dashboard/command",
+        "tot": "str"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 700,
+    "y": 250,
+    "wires": [
+      [
+        "a201000000000008"
+      ]
+    ]
+  },
+  {
+    "id": "a201000000000005",
+    "type": "mqtt out",
+    "z": "a201000000000001",
+    "name": "Gửi lệnh quạt/đèn",
+    "topic": "",
+    "qos": "0",
+    "retain": "false",
+    "respTopic": "",
+    "contentType": "",
+    "userProps": "",
+    "correl": "",
+    "expiry": "",
+    "broker": "a201000000000002",
+    "x": 685,
+    "y": 160,
+    "wires": []
+  },
+  {
+    "id": "a202000000000004",
+    "type": "mqtt in",
+    "z": "a202000000000001",
+    "name": "Đọc hotel/# · Dashboard mới",
+    "topic": "hotel/#",
+    "qos": "1",
+    "datatype": "utf8",
+    "broker": "a201000000000002",
+    "nl": false,
+    "rap": false,
+    "rh": 0,
+    "inputs": 0,
+    "x": 135,
+    "y": 80,
+    "wires": [
+      [
+        "a202000000000008"
+      ]
+    ]
+  },
+  {
+    "id": "a202000000000006",
+    "type": "status",
+    "z": "a202000000000001",
+    "name": "Kết nối broker",
+    "scope": [
+      "a202000000000004"
+    ],
+    "x": 135,
+    "y": 140,
+    "wires": [
+      [
+        "a202000000000008"
+      ]
+    ]
+  },
+  {
+    "id": "a202000000000007",
+    "type": "inject",
+    "z": "a202000000000001",
+    "name": "Kiểm tra mất kết nối",
+    "props": [
+      {
+        "p": "topic",
+        "vt": "str"
+      }
+    ],
+    "repeat": "5",
+    "crontab": "",
+    "once": true,
+    "onceDelay": 1,
+    "topic": "dashboard/tick",
+    "x": 145,
+    "y": 200,
+    "wires": [
+      [
+        "a202000000000008"
+      ]
+    ]
+  },
+  {
+    "id": "a202000000000008",
+    "type": "function",
+    "z": "a202000000000001",
+    "name": "Trạng thái, biểu đồ, nhật ký",
+    "func": "const model = context.get(\"model\") || {\n    broker: false, announced: false, lastLive: 0,\n    env: null, cages: {}, samples: [], events: [], seq: 0\n};\nconst now = Date.now();\nconst online = () => model.broker && model.announced && model.lastLive > 0 && now - model.lastLive < 18000;\nconst markStale = () => {\n    model.lastLive = 0;\n    Object.values(model.cages).forEach(cage => { cage.fresh = false; });\n};\nconst log = text => {\n    model.events.unshift({id: ++model.seq, t: now, text});\n    model.events = model.events.slice(0, 60);\n};\n\nif (msg.topic === \"dashboard/command\") {\n    const {cage, device, value} = msg.payload || {};\n    if (!online() || !model.cages[cage]?.fresh || ![1, 2].includes(cage) ||\n        ![\"fan\", \"light\", \"feed\"].includes(device) || ![0, 1].includes(value)) return null;\n    if (device === \"feed\" && model.cages[cage]?.manual_feed !== true) return null;\n    return [null, {\n        topic: \"hotel/cage/\" + cage + \"/cmd\",\n        payload: JSON.stringify({[device]: value}),\n        qos: 0, retain: false\n    }];\n}\n\nif (msg.status) {\n    model.brokerObserved = true;\n    model.broker = msg.status.fill === \"green\";\n    if (!model.broker) {\n        model.announced = false;\n        markStale();\n    }\n} else if (msg.topic === \"hotel/status\") {\n    model.announced = msg.payload === \"online\";\n    if (!model.announced) markStale();\n} else if (msg.topic === \"hotel/env\" || /^hotel\\/cage\\/[12]\\/status$/.test(msg.topic || \"\")) {\n    let sample;\n    try { sample = JSON.parse(msg.payload); } catch { return null; }\n    if (!sample || typeof sample !== \"object\" || Array.isArray(sample)) return null;\n    if (!msg.retain && model.broker && model.announced) {\n        if (model.lastLive && now - model.lastLive >= 18000) markStale();\n        model.lastLive = now;\n    }\n    if (msg.topic === \"hotel/env\") {\n        if (!msg.retain) {\n            if (sample.mq_alarm === true && model.env?.mq_alarm !== true) log(\"MQ vượt ngưỡng · kiểm tra khu vực chung\");\n            if (sample.mq_alarm === false && model.env?.mq_alarm === true) log(\"MQ đã xuống dưới ngưỡng cảnh báo\");\n            const {temperature, humidity, mq_raw} = sample;\n            model.samples.push({t: now, temperature, humidity, mq_raw});\n            model.samples = model.samples.slice(-120);\n        }\n        model.env = sample;\n    } else {\n        const cage = Number(msg.topic.split(\"/\")[2]);\n        const before = model.cages[cage];\n        if (!msg.retain && before?.boot_id === sample.boot_id &&\n            Number.isInteger(before?.feed_count) && Number.isInteger(sample.feed_count) &&\n            sample.feed_count > before.feed_count) {\n            log(\"Chuồng \" + cage + \" vừa xả thức ăn (\" + (sample.feed_count - before.feed_count) + \" lần)\");\n        }\n        model.cages[cage] = {...sample, fresh: !msg.retain && model.announced};\n    }\n}\n\nif (!online() && model.lastLive && now - model.lastLive >= 18000) markStale();\ncontext.set(\"model\", model);\nreturn [{payload:{\n    online: online(), mqttConnected: (model.broker || model.brokerObserved) ? model.broker : null, env: model.env, cages: model.cages, samples: model.samples, events: model.events\n}}, null];\n",
+    "outputs": 2,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 410,
+    "y": 130,
+    "wires": [
+      [
+        "a202000000000105",
+        "a202000000000108",
+        "a202000000000111",
+        "a202000000000114",
+        "a202000000000117"
+      ],
+      [
+        "a202000000000005"
+      ]
+    ]
+  },
+  {
+    "id": "a202000000000014",
+    "type": "change",
+    "z": "a202000000000001",
+    "name": "Chuyển lệnh từ dashboard",
+    "rules": [
+      {
+        "t": "set",
+        "p": "topic",
+        "pt": "msg",
+        "to": "dashboard/command",
+        "tot": "str"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 1060,
+    "y": 260,
+    "wires": [
+      [
+        "a202000000000008"
+      ]
+    ]
+  },
+  {
+    "id": "a202000000000005",
+    "type": "mqtt out",
+    "z": "a202000000000001",
+    "name": "Gửi lệnh · Dashboard mới",
+    "topic": "",
+    "qos": "0",
+    "retain": "false",
+    "respTopic": "",
+    "contentType": "",
+    "userProps": "",
+    "correl": "",
+    "expiry": "",
+    "broker": "a201000000000002",
+    "x": 685,
+    "y": 160,
+    "wires": []
+  },
+  {
+    "id": "a202000000000105",
+    "type": "ui-template",
+    "z": "a202000000000001",
+    "group": "a202000000000104",
+    "page": "",
+    "ui": "",
+    "name": "HOME",
+    "order": 1,
+    "width": "12",
+    "height": "0",
+    "head": "",
+    "format": "<template><section class=\"pet-hotel\">\n<header class=\"ph-hero\">\n  <div>\n    <h2>Khách sạn thú cưng</h2>\n    <p>Theo dõi hai chuồng và điều khiển thiết bị từ xa.</p>\n  </div>\n  <div class=\"ph-clock\">\n    <time :datetime=\"clockIso\">{{ clockTime }}</time>\n    <span>{{ clockDate }} · Giờ Việt Nam</span>\n  </div>\n</header>\n<div class=\"ph-overview\">\n  <section class=\"ph-card ph-project\" aria-labelledby=\"ph-project-title\">\n    <h3 id=\"ph-project-title\">Thông tin đồ án</h3>\n    <dl class=\"ph-project-people\">\n      <div class=\"ph-project-person\">\n        <dt>Sinh viên thực hiện</dt>\n        <dd>Nguyễn Tiến Dũng <span class=\"ph-student-id\" aria-label=\"Mã sinh viên 23001586\">23001586</span></dd>\n      </div>\n      <div class=\"ph-project-person\">\n        <dt>Giảng viên hướng dẫn</dt>\n        <dd>Nguyễn Anh Tuấn</dd>\n      </div>\n    </dl>\n    <div class=\"ph-project-footer\">\n      <a class=\"ph-github\" href=\"https://github.com/dung372005/Iot_ck\" target=\"_blank\" rel=\"noopener noreferrer\">\n        <span>GitHub</span><span class=\"ph-github-repo\">dung372005/Iot_ck</span><span aria-hidden=\"true\">↗</span>\n      </a>\n    </div>\n  </section>\n  <section class=\"ph-card ph-link-card\">\n    <h3>Thiết bị ESP32</h3>\n    <span class=\"ph-pill\" :class=\"deviceStatus.tone\">{{ deviceStatus.label }}</span>\n    <p>{{ deviceStatus.hint }}</p>\n  </section>\n  <section class=\"ph-card ph-link-card\">\n    <h3>Kết nối MQTT</h3>\n    <span class=\"ph-pill\" :class=\"mqttStatus.tone\">{{ mqttStatus.label }}</span>\n    <p>Node-RED ↔ MQTT broker</p>\n  </section>\n</div>\n<h3>Trạng thái chuồng</h3>\n<div class=\"hotel-grid two\">\n  <article v-for=\"id in [1,2]\" :key=\"id\" class=\"panel cage\" :class=\"status(id).color\">\n    <h3>Chuồng {{ id }}</h3><strong>{{ status(id).label }}</strong>\n    <p>Khoảng cách · {{ formatReading(data.cages?.[id]?.distance_cm, 'cm') }}</p>\n    <p>{{ feedText(data.cages?.[id]) }}</p>\n  </article>\n</div>\n<nav class=\"hotel-grid two\" aria-label=\"Các trang giám sát và điều khiển\">\n  <a class=\"panel shortcut\" href=\"./moi-truong\">Hệ thống giám sát →</a>\n  <a class=\"panel shortcut\" href=\"./led\">Điều khiển LED →</a>\n  <a class=\"panel shortcut\" href=\"./quat\">Điều khiển quạt →</a>\n  <a class=\"panel shortcut\" href=\"./food\">Máng thức ăn →</a>\n</nav>\n</section></template>\n<script>\nexport default {\n  data() {\n    return {\n      clockNow: Date.now(), clockTimer: null,\n      controls: [{key:'fan',label:'Quạt'}, {key:'light',label:'Đèn'}],\n      metrics: [\n        {key:'temperature',label:'Nhiệt độ',unit:'°C',max:60,color:'#b64d31'},\n        {key:'humidity',label:'Độ ẩm',unit:'%RH',max:100,color:'#2866a3'},\n        {key:'mq_raw',label:'MQ',unit:'ADC',max:4095,color:'#407357'}\n      ]\n    }\n  },\n  mounted() {\n    this.clockNow = Date.now()\n    this.clockTimer = setInterval(() => { this.clockNow = Date.now() }, 1000)\n  },\n  beforeUnmount() { clearInterval(this.clockTimer) },\n  computed: {\n    clockIso() { return new Date(this.clockNow).toISOString() },\n    clockTime() {\n      return new Intl.DateTimeFormat('vi-VN', {\n        timeZone:'Asia/Ho_Chi_Minh', hour:'2-digit', minute:'2-digit', second:'2-digit', hourCycle:'h23'\n      }).format(this.clockNow)\n    },\n    clockDate() {\n      return new Intl.DateTimeFormat('vi-VN', {\n        timeZone:'Asia/Ho_Chi_Minh', weekday:'long', day:'2-digit', month:'2-digit', year:'numeric'\n      }).format(this.clockNow)\n    },\n    deviceStatus() {\n      if (this.data.mqttConnected !== true) return {tone:'',label:'Chưa xác định',hint:'Đang chờ xác nhận qua MQTT'}\n      return this.data.online\n        ? {tone:'good',label:'Online',hint:'Đang nhận dữ liệu từ ESP32'}\n        : {tone:'bad',label:'Offline',hint:'Chưa nhận dữ liệu mới từ ESP32'}\n    },\n    mqttStatus() {\n      if (this.data.mqttConnected === true) return {tone:'good',label:'Đã kết nối'}\n      if (this.data.mqttConnected === false) return {tone:'bad',label:'Mất kết nối'}\n      return {tone:'',label:'Đang kiểm tra'}\n    },\n    data() { return this.msg?.payload || {} },\n    firstTime() { return this.time(this.data.samples?.[0]?.t) },\n    lastTime() { const a = this.data.samples || []; return this.time(a[a.length - 1]?.t) },\n    feedEvents() { return (this.data.events || []).filter(entry => entry.text.includes('xả thức ăn')) },\n    airEvents() { return (this.data.events || []).filter(entry => entry.text.startsWith('MQ ')) },\n    airStatus() {\n      const e = this.data.env\n      if (!this.data.online || !e) return 'Đang chờ dữ liệu môi trường'\n      if (!e.mq_ready) return 'MQ đang làm nóng'\n      if (!e.mq_alert_enabled) return 'MQ đang ghi ADC thô · Chưa cài ngưỡng cảnh báo'\n      return e.mq_alarm ? 'MQ vượt ngưỡng · Kiểm tra và vệ sinh khu vực chung' : 'MQ dưới ngưỡng đã cài'\n    }\n  },\n  methods: {\n    ready(id) { return !!(this.data.online && this.data.cages?.[id]?.fresh) },\n    feed(id, value) { this.send({payload:{cage:id, device:'feed', value}}) },\n    gaugePercent(metric) {\n      const n = this.data.env?.[metric.key]\n      return Number.isFinite(n) ? Math.max(0, Math.min(100, 100*n/metric.max)) : 0\n    },\n    status(id) {\n      const cage = this.data.cages?.[id]\n      if (!this.data.online || !cage?.fresh) return {color:'unknown',label:'Chưa có trạng thái mới'}\n      if (this.data.env?.mq_alarm) return {color:'warning',label:'Kiểm tra môi trường chung'}\n      if (cage.occupied === true) return {color:'occupied',label:'Có thú cưng'}\n      if (cage.occupied === false) return {color:'empty',label:'Trống'}\n      return {color:'unknown',label:'HC-SR04 chưa có phép đo hợp lệ'}\n    },\n    feedText(cage) {\n      if (!this.data.online || !cage?.fresh) return 'Đang chờ trạng thái máng'\n      if (cage.feeding) return 'Đang mở máng'\n      return cage.near_bowl ? 'IR phát hiện vật gần máng' : 'Máng đang đóng'\n    },\n    time(t) { return Number.isFinite(t) ? new Date(t).toLocaleTimeString('vi-VN') : '' },\n    formatReading(n, unit) { return Number.isFinite(n) ? n.toLocaleString('vi-VN', {maximumFractionDigits:1}) + ' ' + unit : '—' },\n    switchOutput(event, id, key) {\n      const on = event.target.checked\n      event.target.checked = this.data.cages?.[id]?.[key] === true\n      this.send({payload:{cage:id, device:key, value:Number(on)}})\n    },\n    lines(metric) {\n      const samples = this.data.samples || []\n      if (!samples.length) return []\n      const start = samples[0].t\n      const end = samples[samples.length - 1].t\n      const segments = []\n      let points = []\n      let previousTime\n      for (const row of samples) {\n        const value = row[metric.key]\n        if (!Number.isFinite(value) || (previousTime && row.t - previousTime > 15000)) {\n          if (points.length) segments.push(points.join(' '))\n          points = []\n        }\n        if (Number.isFinite(value)) {\n          const x = 36 + 238 * (row.t - start) / Math.max(1, end - start)\n          const y = 82 - 72 * Math.max(0, Math.min(value, metric.max)) / metric.max\n          points.push(x.toFixed(1) + ',' + y.toFixed(1))\n        }\n        previousTime = row.t\n      }\n      if (points.length) segments.push(points.join(' '))\n      return segments\n    },\n    downloadCsv() {\n      const rows = ['timestamp_iso,temperature_c,humidity_rh,mq_raw']\n      for (const row of this.data.samples || []) {\n        rows.push([new Date(row.t).toISOString(), row.temperature ?? '', row.humidity ?? '', row.mq_raw ?? ''].join(','))\n      }\n      const url = URL.createObjectURL(new Blob([rows.join('\\n')], {type:'text/csv;charset=utf-8'}))\n      const anchor = document.createElement('a')\n      anchor.href = url\n      anchor.download = 'pet-hotel-env.csv'\n      anchor.click()\n      setTimeout(() => URL.revokeObjectURL(url), 1000)\n    }\n  }\n}\n</script>\n<style>\n.pet-hotel {display:grid;gap:16px;padding:clamp(12px,2vw,26px);color:#233732}\n.pet-hotel h2 {font-size:clamp(1.4rem,3vw,2rem);line-height:1.2;margin-bottom:4px}\n.pet-hotel h3 {font-size:1.03rem;margin-bottom:8px}\n.pet-hotel p {color:#475e56}\n.pet-hotel .intro,.pet-hotel .headline {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}\n.pet-hotel .intro {padding:22px;background:#e3f0ea;border:1px solid #cde2d9;border-radius:12px}\n.pet-hotel .connection {display:inline-block;background:#f8e9e7;color:#94382f;border-radius:30px;padding:6px 12px;font-weight:650}\n.pet-hotel .connection.on {background:#d7eee1;color:#155a40}\n.pet-hotel .hotel-grid {display:grid;gap:14px}\n.pet-hotel .two {grid-template-columns:repeat(2,minmax(0,1fr))}\n.pet-hotel .three {grid-template-columns:repeat(3,minmax(0,1fr))}\n.pet-hotel .panel {border:1px solid #dbe8e3;border-radius:10px;background:#fff;padding:16px;min-width:0}\n.pet-hotel .cage {border-left:5px solid #829894}\n.pet-hotel .cage.empty {background:#f2faf3;border-left-color:#388052}\n.pet-hotel .cage.occupied {background:#fff4f1;border-left-color:#b84e41}\n.pet-hotel .cage.warning {background:#fff6df;border-left-color:#b38b19}\n.pet-hotel .shortcut {font-weight:650;color:#185b4a;text-decoration:none}\n.pet-hotel .shortcut:hover {background:#e3f0ea}\n.pet-hotel .gauge {text-align:center}\n.pet-hotel .gauge svg {display:block;width:min(100%,210px);margin:auto}\n.pet-hotel .trend {display:block;width:100%;height:auto}\n.pet-hotel svg text {font-size:9px;fill:#475e56}\n.pet-hotel svg .gauge-value {font-size:18px;font-weight:700;fill:#233732}\n.pet-hotel .actions,.pet-hotel .output-switch {display:flex;gap:10px;align-items:center;margin-top:12px}\n.pet-hotel .output-switch {justify-content:space-between}\n.pet-hotel .output-switch input {accent-color:#1d6154;width:22px;height:22px}\n.pet-hotel .action {width:max-content;padding:7px 13px;border-radius:6px;background:#1d6154;color:#fff;border:1px solid #1d6154}\n.pet-hotel .action.outline {background:#fff;color:#1d6154}\n.pet-hotel .action:disabled {opacity:.48;cursor:not-allowed}\n.pet-hotel .events {padding-left:20px;max-height:220px;overflow:auto}\n@media(max-width:850px){.pet-hotel .three {grid-template-columns:repeat(2,minmax(0,1fr))}}\n@media(max-width:560px){.pet-hotel .two,.pet-hotel .three {grid-template-columns:1fr}}\n.pet-hotel .ph-hero {display:flex;align-items:center;justify-content:space-between;gap:18px;padding:20px 24px;border-radius:13px;background:#174c42;color:#fff}\n.pet-hotel .ph-hero h2 {margin:0 0 5px;color:#fff}\n.pet-hotel .ph-hero p,.pet-hotel .ph-clock span {margin:0;color:#d6ece5;font-size:.9rem}\n.pet-hotel .ph-clock {text-align:right;flex-shrink:0}\n.pet-hotel .ph-clock time {display:block;color:#fff;font-size:clamp(1.8rem,4vw,2.8rem);font-weight:700;font-variant-numeric:tabular-nums;line-height:1.15;letter-spacing:.035em}\n.pet-hotel .ph-overview {display:grid;grid-template-columns:minmax(0,1.5fr) repeat(2,minmax(0,1fr));gap:12px}\n.pet-hotel .ph-card {min-width:0;padding:15px 17px;border:1px solid #dae7e2;border-radius:10px;background:#fff}\n.pet-hotel .ph-card h3 {margin:0 0 10px;font-size:1rem}\n.pet-hotel .ph-project h3 {margin:0 0 13px}\n.pet-hotel .ph-project-people {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:9px;margin:0}\n.pet-hotel .ph-project-person {min-width:0;padding:10px 12px;border:1px solid #e5efeb;border-radius:8px;background:#f5faf8}\n.pet-hotel .ph-project dt,.pet-hotel .ph-link-card p {font-size:.83rem;color:#526a61}\n.pet-hotel .ph-project dd {display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px;margin:3px 0 0;line-height:1.35;font-weight:650}\n.pet-hotel .ph-student-id {padding:2px 6px;border-radius:5px;background:#e6f0ec;color:#345a4c;font-size:.75rem;font-weight:650;font-variant-numeric:tabular-nums}\n.pet-hotel .ph-project-footer {margin-top:12px}\n.pet-hotel .ph-project .ph-github {display:inline-flex;align-items:center;flex-wrap:wrap;gap:4px 8px;max-width:100%;padding:6px 10px;border:1px solid #c9ded6;border-radius:7px;color:#176150;background:#fff;font-size:.82rem;font-weight:700;text-decoration:none}\n.pet-hotel .ph-github-repo {font-weight:500;overflow-wrap:anywhere}\n.pet-hotel .ph-project .ph-github:hover {background:#ecf6f2}\n.pet-hotel .ph-project .ph-github:focus-visible {outline:2px solid #176150;outline-offset:2px}\n.pet-hotel .ph-link-card p {margin:9px 0 0}\n.pet-hotel .ph-pill {display:inline-flex;align-items:center;gap:7px;padding:4px 9px;border-radius:100px;font-size:.84rem;font-weight:700;color:#535c58;background:#eef1ef}\n.pet-hotel .ph-pill::before {content:\"\";width:7px;height:7px;border-radius:50%;background:currentColor}\n.pet-hotel .ph-pill.good {background:#e4f3e9;color:#166141}\n.pet-hotel .ph-pill.bad {background:#fbeceb;color:#962e27}\n@media(max-width:860px){.pet-hotel .ph-overview {grid-template-columns:repeat(2,minmax(0,1fr))}.pet-hotel .ph-project {grid-column:1/-1}}\n@media(max-width:500px){.pet-hotel .ph-overview {grid-template-columns:1fr}.pet-hotel .ph-hero {flex-wrap:wrap;padding:16px}.pet-hotel .ph-clock {text-align:left}}\n</style>\n",
+    "storeOutMessages": false,
+    "passthru": false,
+    "resendOnRefresh": false,
+    "templateScope": "local",
+    "className": "",
+    "x": 705,
+    "y": 100,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "a202000000000108",
+    "type": "ui-template",
+    "z": "a202000000000001",
+    "group": "a202000000000107",
+    "page": "",
+    "ui": "",
+    "name": "Hệ thống giám sát",
+    "order": 1,
+    "width": "12",
+    "height": "0",
+    "head": "",
+    "format": "<template>\n  <section class=\"hotel-monitor\">\n    <header><div><h2>Môi trường chuồng nuôi</h2><p>{{ airStatus }}</p></div>\n      <span class=\"badge\" :class=\"{online: model.online}\">ESP32 {{ model.online ? 'online' : 'offline' }}</span>\n    </header>\n    <section class=\"panel\">\n      <h3>Chỉ số hiện tại</h3>\n      <div class=\"columns gauges\">\n        <article v-for=\"m in metrics\" :key=\"m.key\">\n          <h4>{{ m.label }}</h4>\n          <svg viewBox=\"0 0 240 140\" role=\"img\" :aria-label=\"m.label + ' ' + reading(m)\">\n            <path :d=\"arc(0, 100, 96)\" class=\"track\"/>\n            <path v-for=\"band in m.bands\" :key=\"band[0]\" :d=\"arc(band[0],band[1],96)\" :stroke=\"band[2]\" class=\"band\"/>\n            <path v-if=\"fraction(m) > 0\" :d=\"arc(0, fraction(m), 85)\" :stroke=\"m.color\" class=\"fill\"/>\n            <line v-if=\"current(m) !== null\" v-bind=\"needle(m)\" class=\"needle\"/>\n            <text x=\"120\" y=\"85\" class=\"gauge-number\" text-anchor=\"middle\">{{ reading(m) }}</text>\n            <text x=\"120\" y=\"105\" text-anchor=\"middle\">{{ m.unit }}</text>\n            <text x=\"34\" y=\"130\" text-anchor=\"middle\">{{ m.min }}</text>\n            <text x=\"206\" y=\"130\" text-anchor=\"middle\">{{ m.max }}</text>\n          </svg>\n        </article>\n      </div>\n    </section>\n    <section class=\"panel\">\n      <div class=\"bar\"><h3>Biểu đồ theo thời gian</h3>\n        <button :disabled=\"!samples.length\" @click=\"downloadCsv\">Tải CSV</button>\n      </div>\n      <div class=\"columns\">\n        <article v-for=\"m in metrics\" :key=\"m.key\" class=\"history\">\n          <h4><span class=\"swatch\" :style=\"{background:m.color}\"></span>{{ m.label }} · {{ m.unit }}</h4>\n          <p v-if=\"!plots[m.key].points.length\" class=\"empty\">Đang chờ dữ liệu hợp lệ</p>\n          <svg v-else viewBox=\"0 0 400 210\" role=\"img\" :aria-label=\"'Lịch sử '+m.label\">\n            <rect x=\"54\" y=\"12\" width=\"330\" height=\"165\" class=\"plot-bg\"/>\n            <g v-for=\"tick in plots[m.key].yTicks\" :key=\"tick.y\">\n              <line x1=\"54\" x2=\"384\" :y1=\"tick.y\" :y2=\"tick.y\" class=\"grid\"/>\n              <text x=\"48\" :y=\"tick.y+4\" text-anchor=\"end\">{{ tick.label }}</text>\n            </g>\n            <g v-for=\"tick in plots[m.key].xTicks\" :key=\"tick.x\">\n              <line :x1=\"tick.x\" :x2=\"tick.x\" y1=\"12\" y2=\"177\" class=\"grid\"/>\n              <text :x=\"tick.x\" y=\"194\" :text-anchor=\"tick.anchor\">{{ time(tick.t) }}</text>\n            </g>\n            <path d=\"M54 12V177H384\" class=\"axes\"/>\n            <path :d=\"plots[m.key].path\" :stroke=\"m.color\" class=\"trace\"/>\n            <circle v-for=\"p in plots[m.key].points\" :key=\"p.index\" :cx=\"p.x\" :cy=\"p.y\"\n                    r=\"2.2\" :fill=\"m.color\"><title>{{ time(p.t) }} · {{ formatNumber(p.n,2) }} {{ m.unit }}</title></circle>\n          </svg>\n        </article>\n      </div>\n    </section>\n    <section class=\"panel\"><h3>Nhật ký cảnh báo môi trường</h3>\n      <ul v-if=\"airEvents.length\"><li v-for=\"e in airEvents\" :key=\"e.id\">{{ time(e.t) }} · {{ e.text }}</li></ul>\n      <p v-else>Chưa có sự kiện môi trường.</p>\n    </section>\n  </section>\n</template>\n<script>\nexport default {\n  data() {\n    const bands = [[0,55,'#76bc67'],[55,78,'#e6b549'],[78,100,'#cd6963']]\n    return {metrics:[\n      {key:'temperature', label:'Nhiệt độ', unit:'°C', min:0, max:60, margin:0.3, color:'#bd623c', bands},\n      {key:'humidity', label:'Độ ẩm', unit:'%RH', min:0, max:100, margin:0.5, color:'#306cba', bands},\n      {key:'mq_raw', label:'Cảm biến MQ', unit:'ADC', min:0, max:4095, margin:5, color:'#337763', bands:[]}\n    ]}\n  },\n  computed: {\n    model() { return this.msg?.payload || {} },\n    samples() { return Array.isArray(this.model.samples) ? this.model.samples : [] },\n    plots() { return Object.fromEntries(this.metrics.map(m => [m.key, this.plot(m)])) },\n    airEvents() { return (this.model.events || []).filter(e => e.text.startsWith('MQ ')) },\n    airStatus() {\n      const env = this.model.env\n      if (!this.model.online || !env) return 'Đang chờ dữ liệu môi trường'\n      if (!env.mq_ready) return 'MQ đang làm nóng'\n      if (!env.mq_alert_enabled) return 'MQ chưa cài ngưỡng cảnh báo'\n      return env.mq_alarm ? 'MQ vượt ngưỡng đã cài' : 'MQ dưới ngưỡng đã cài'\n    }\n  },\n  methods: {\n    formatNumber(n,digits) { return n.toLocaleString('vi-VN',{maximumFractionDigits:digits}) },\n    time(t) {\n      return new Date(t).toLocaleTimeString('vi-VN',{hour:'2-digit',minute:'2-digit',second:'2-digit'})\n    },\n    current(m) {\n      const n = this.model.env?.[m.key]\n      return this.model.online && Number.isFinite(n) ? n : null\n    },\n    reading(m) {\n      const n = this.current(m)\n      return n === null ? '—' : this.formatNumber(n,2)\n    },\n    fraction(m) {\n      return Math.min(100,Math.max(0,100*(this.current(m)-m.min)/(m.max-m.min)))\n    },\n    polar(percent,radius) {\n      const a = Math.PI * percent / 100\n      return [120-radius*Math.cos(a),114-radius*Math.sin(a)]\n    },\n    arc(from,to,radius) {\n      return 'M'+this.polar(from,radius).join(',')+' A'+radius+','+radius+' 0 0 1 '+this.polar(to,radius).join(',')\n    },\n    needle(m) {\n      const [x1,y1] = this.polar(this.fraction(m),74)\n      const [x2,y2] = this.polar(this.fraction(m),103)\n      return {x1,y1,x2,y2}\n    },\n    plot(m) {\n      const values = this.samples.map(row=>row[m.key]).filter(Number.isFinite)\n      if (!values.length) return {points:[]}\n      const start = this.samples[0].t\n      const end = this.samples[this.samples.length-1].t\n      const minimum = Math.min(...values)\n      const maximum = Math.max(...values)\n      const pad = Math.max(m.margin,(maximum-minimum)*0.08)\n      const rough = (maximum-minimum+2*pad)/4\n      const magnitude = 10**Math.floor(Math.log10(rough))\n      const step = ([1,2,2.5,5,10].find(n=>n*magnitude>=rough) || 10)*magnitude\n      const low = Math.floor((minimum-pad)/step)*step\n      const min = m.key === 'temperature' ? low : Math.max(0,low)\n      const max = Math.ceil((maximum+pad)/step)*step\n      const y = n => 177-165*(n-min)/(max-min)\n      const x = t => end === start ? 219 : 54+330*(t-start)/(end-start)\n      const yTicks = Array.from({length:Math.round((max-min)/step)+1},(_,i)=>{\n        const n = min+i*step\n        return {y:y(n),label:this.formatNumber(n,3)}\n      })\n      const xTicks = (end === start ? [0.5] : [0,0.25,0.5,0.75,1]).map(f=>({\n        x:54+330*f,t:start+(end-start)*f,anchor:f===0?'start':f===1?'end':'middle'\n      }))\n      const points = []\n      const path = []\n      let prev = null\n      this.samples.forEach((row,index)=>{\n        const n = row[m.key]\n        if (!Number.isFinite(n)) { prev = null; return }\n        const point = {index,n,t:row.t,x:x(row.t),y:y(n)}\n        path.push((prev !== null && row.t-prev<=15000?'L':'M')+point.x.toFixed(2)+','+point.y.toFixed(2))\n        points.push(point)\n        prev = row.t\n      })\n      return {points,path:path.join(' '),xTicks,yTicks}\n    },\n    downloadCsv() {\n      const rows = ['timestamp_iso,temperature_c,humidity_rh,mq_raw']\n      for (const row of this.samples) {\n        rows.push([new Date(row.t).toISOString(),row.temperature??'',row.humidity??'',row.mq_raw??''].join(','))\n      }\n      const url = URL.createObjectURL(new Blob([rows.join('\\n')],{type:'text/csv;charset=utf-8'}))\n      const link = document.createElement('a')\n      link.href = url\n      link.download = 'pet-hotel-env.csv'\n      link.click()\n      setTimeout(()=>URL.revokeObjectURL(url),1000)\n    }\n  }\n}\n</script>\n<style>\n.hotel-monitor {display:grid;gap:16px;padding:clamp(10px,2vw,24px);color:#20332e}\n.hotel-monitor header,.hotel-monitor .bar {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}\n.hotel-monitor header p,.hotel-monitor .panel p {color:#53645e;margin:4px 0}\n.hotel-monitor .badge {background:#f6e7e4;color:#912f22;border-radius:30px;padding:5px 12px;font-weight:650}\n.hotel-monitor .badge.online {background:#e0f0e7;color:#185e43}\n.hotel-monitor .panel {min-width:0;background:#fff;border:1px solid #d9e4df;border-radius:12px;padding:14px}\n.hotel-monitor .columns {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:10px}\n.hotel-monitor article {min-width:0;padding:8px;border:1px solid #edf1ef;border-radius:8px}\n.hotel-monitor h4 {text-align:center;margin-bottom:3px}\n.hotel-monitor svg {display:block;width:100%;height:auto}\n.hotel-monitor .gauges svg {max-width:240px;margin:auto}\n.hotel-monitor svg text {fill:#596963;font-size:10px}\n.hotel-monitor .gauge-number {font-weight:700;font-size:27px;fill:#20332e}\n.hotel-monitor .track,.hotel-monitor .fill,.hotel-monitor .band {fill:none}\n.hotel-monitor .track {stroke:#e7eeeb;stroke-width:5}\n.hotel-monitor .band {stroke-width:5}\n.hotel-monitor .fill {stroke-width:11}\n.hotel-monitor .needle {stroke:#263a34;stroke-width:2.5;stroke-linecap:round}\n.hotel-monitor .plot-bg {fill:#fbfdfc}\n.hotel-monitor .grid {stroke:#e2e9e6;stroke-width:1}\n.hotel-monitor .axes {stroke:#95a7a0;fill:none}\n.hotel-monitor .trace {fill:none;stroke-width:1.7}\n.hotel-monitor .swatch {display:inline-block;width:9px;height:9px;margin-right:7px;border-radius:50%}\n.hotel-monitor .empty {min-height:120px;display:grid;place-items:center;text-align:center}\n.hotel-monitor button {border:1px solid #8aaca0;border-radius:6px;padding:5px 10px;color:#1d6154}\n.hotel-monitor button:disabled {opacity:.5}\n.hotel-monitor ul {padding-left:22px;max-height:200px;overflow:auto}\n@media(max-width:800px){.hotel-monitor .columns {grid-template-columns:1fr}}\n</style>\n",
+    "storeOutMessages": false,
+    "passthru": false,
+    "resendOnRefresh": false,
+    "templateScope": "local",
+    "className": "",
+    "x": 710,
+    "y": 60,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "a202000000000111",
+    "type": "ui-template",
+    "z": "a202000000000001",
+    "group": "a202000000000110",
+    "page": "",
+    "ui": "",
+    "name": "LED",
+    "order": 1,
+    "width": "12",
+    "height": "0",
+    "head": "",
+    "format": "<template><section class=\"pet-hotel\">\n<h2>Điều khiển đèn LED</h2>\n<p>Trạng thái cập nhật từ phản hồi của ESP32.</p>\n<div class=\"hotel-grid two\">\n  <article v-for=\"id in [1,2]\" :key=\"id\" class=\"panel\">\n    <h3>Chuồng {{ id }}</h3>\n    <label class=\"output-switch\">\n      <span>{{ ready(id) ? (data.cages[id].light ? 'Đang bật' : 'Đang tắt') : 'Chờ kết nối hoặc dữ liệu' }}</span>\n      <input type=\"checkbox\" role=\"switch\" :aria-label=\"'đèn LED chuồng '+id\"\n             :checked=\"ready(id) && data.cages[id].light === true\" :disabled=\"!ready(id)\"\n             @change=\"switchOutput($event,id,'light')\">\n    </label>\n  </article>\n</div>\n</section></template>\n<script>\nexport default {\n  data() {\n    return {\n      controls: [{key:'fan',label:'Quạt'}, {key:'light',label:'Đèn'}],\n      metrics: [\n        {key:'temperature',label:'Nhiệt độ',unit:'°C',max:60,color:'#b64d31'},\n        {key:'humidity',label:'Độ ẩm',unit:'%RH',max:100,color:'#2866a3'},\n        {key:'mq_raw',label:'MQ',unit:'ADC',max:4095,color:'#407357'}\n      ]\n    }\n  },\n  computed: {\n    data() { return this.msg?.payload || {} },\n    firstTime() { return this.time(this.data.samples?.[0]?.t) },\n    lastTime() { const a = this.data.samples || []; return this.time(a[a.length - 1]?.t) },\n    feedEvents() { return (this.data.events || []).filter(entry => entry.text.includes('xả thức ăn')) },\n    airEvents() { return (this.data.events || []).filter(entry => entry.text.startsWith('MQ ')) },\n    airStatus() {\n      const e = this.data.env\n      if (!this.data.online || !e) return 'Đang chờ dữ liệu môi trường'\n      if (!e.mq_ready) return 'MQ đang làm nóng'\n      if (!e.mq_alert_enabled) return 'MQ đang ghi ADC thô · Chưa cài ngưỡng cảnh báo'\n      return e.mq_alarm ? 'MQ vượt ngưỡng · Kiểm tra và vệ sinh khu vực chung' : 'MQ dưới ngưỡng đã cài'\n    }\n  },\n  methods: {\n    ready(id) { return !!(this.data.online && this.data.cages?.[id]?.fresh) },\n    feed(id, value) { this.send({payload:{cage:id, device:'feed', value}}) },\n    gaugePercent(metric) {\n      const n = this.data.env?.[metric.key]\n      return Number.isFinite(n) ? Math.max(0, Math.min(100, 100*n/metric.max)) : 0\n    },\n    status(id) {\n      const cage = this.data.cages?.[id]\n      if (!this.data.online || !cage?.fresh) return {color:'unknown',label:'Chưa có trạng thái mới'}\n      if (this.data.env?.mq_alarm) return {color:'warning',label:'Kiểm tra môi trường chung'}\n      if (cage.occupied === true) return {color:'occupied',label:'Có thú cưng'}\n      if (cage.occupied === false) return {color:'empty',label:'Trống'}\n      return {color:'unknown',label:'HC-SR04 chưa có phép đo hợp lệ'}\n    },\n    feedText(cage) {\n      if (!this.data.online || !cage?.fresh) return 'Đang chờ trạng thái máng'\n      if (cage.feeding) return 'Đang mở máng'\n      return cage.near_bowl ? 'IR phát hiện vật gần máng' : 'Máng đang đóng'\n    },\n    time(t) { return Number.isFinite(t) ? new Date(t).toLocaleTimeString('vi-VN') : '' },\n    formatReading(n, unit) { return Number.isFinite(n) ? n.toLocaleString('vi-VN', {maximumFractionDigits:1}) + ' ' + unit : '—' },\n    switchOutput(event, id, key) {\n      const on = event.target.checked\n      event.target.checked = this.data.cages?.[id]?.[key] === true\n      this.send({payload:{cage:id, device:key, value:Number(on)}})\n    },\n    lines(metric) {\n      const samples = this.data.samples || []\n      if (!samples.length) return []\n      const start = samples[0].t\n      const end = samples[samples.length - 1].t\n      const segments = []\n      let points = []\n      let previousTime\n      for (const row of samples) {\n        const value = row[metric.key]\n        if (!Number.isFinite(value) || (previousTime && row.t - previousTime > 15000)) {\n          if (points.length) segments.push(points.join(' '))\n          points = []\n        }\n        if (Number.isFinite(value)) {\n          const x = 36 + 238 * (row.t - start) / Math.max(1, end - start)\n          const y = 82 - 72 * Math.max(0, Math.min(value, metric.max)) / metric.max\n          points.push(x.toFixed(1) + ',' + y.toFixed(1))\n        }\n        previousTime = row.t\n      }\n      if (points.length) segments.push(points.join(' '))\n      return segments\n    },\n    downloadCsv() {\n      const rows = ['timestamp_iso,temperature_c,humidity_rh,mq_raw']\n      for (const row of this.data.samples || []) {\n        rows.push([new Date(row.t).toISOString(), row.temperature ?? '', row.humidity ?? '', row.mq_raw ?? ''].join(','))\n      }\n      const url = URL.createObjectURL(new Blob([rows.join('\\n')], {type:'text/csv;charset=utf-8'}))\n      const anchor = document.createElement('a')\n      anchor.href = url\n      anchor.download = 'pet-hotel-env.csv'\n      anchor.click()\n      setTimeout(() => URL.revokeObjectURL(url), 1000)\n    }\n  }\n}\n</script>\n<style>\n.pet-hotel {display:grid;gap:16px;padding:clamp(12px,2vw,26px);color:#233732}\n.pet-hotel h2 {font-size:clamp(1.4rem,3vw,2rem);line-height:1.2;margin-bottom:4px}\n.pet-hotel h3 {font-size:1.03rem;margin-bottom:8px}\n.pet-hotel p {color:#475e56}\n.pet-hotel .intro,.pet-hotel .headline {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}\n.pet-hotel .intro {padding:22px;background:#e3f0ea;border:1px solid #cde2d9;border-radius:12px}\n.pet-hotel .connection {display:inline-block;background:#f8e9e7;color:#94382f;border-radius:30px;padding:6px 12px;font-weight:650}\n.pet-hotel .connection.on {background:#d7eee1;color:#155a40}\n.pet-hotel .hotel-grid {display:grid;gap:14px}\n.pet-hotel .two {grid-template-columns:repeat(2,minmax(0,1fr))}\n.pet-hotel .three {grid-template-columns:repeat(3,minmax(0,1fr))}\n.pet-hotel .panel {border:1px solid #dbe8e3;border-radius:10px;background:#fff;padding:16px;min-width:0}\n.pet-hotel .cage {border-left:5px solid #829894}\n.pet-hotel .cage.empty {background:#f2faf3;border-left-color:#388052}\n.pet-hotel .cage.occupied {background:#fff4f1;border-left-color:#b84e41}\n.pet-hotel .cage.warning {background:#fff6df;border-left-color:#b38b19}\n.pet-hotel .shortcut {font-weight:650;color:#185b4a;text-decoration:none}\n.pet-hotel .shortcut:hover {background:#e3f0ea}\n.pet-hotel .gauge {text-align:center}\n.pet-hotel .gauge svg {display:block;width:min(100%,210px);margin:auto}\n.pet-hotel .trend {display:block;width:100%;height:auto}\n.pet-hotel svg text {font-size:9px;fill:#475e56}\n.pet-hotel svg .gauge-value {font-size:18px;font-weight:700;fill:#233732}\n.pet-hotel .actions,.pet-hotel .output-switch {display:flex;gap:10px;align-items:center;margin-top:12px}\n.pet-hotel .output-switch {justify-content:space-between}\n.pet-hotel .output-switch input {accent-color:#1d6154;width:22px;height:22px}\n.pet-hotel .action {width:max-content;padding:7px 13px;border-radius:6px;background:#1d6154;color:#fff;border:1px solid #1d6154}\n.pet-hotel .action.outline {background:#fff;color:#1d6154}\n.pet-hotel .action:disabled {opacity:.48;cursor:not-allowed}\n.pet-hotel .events {padding-left:20px;max-height:220px;overflow:auto}\n@media(max-width:850px){.pet-hotel .three {grid-template-columns:repeat(2,minmax(0,1fr))}}\n@media(max-width:560px){.pet-hotel .two,.pet-hotel .three {grid-template-columns:1fr}}\n</style>\n",
+    "storeOutMessages": false,
+    "passthru": false,
+    "resendOnRefresh": false,
+    "templateScope": "local",
+    "className": "",
+    "x": 705,
+    "y": 220,
+    "wires": [
+      [
+        "a202000000000014"
+      ]
+    ]
+  },
+  {
+    "id": "a202000000000114",
+    "type": "ui-template",
+    "z": "a202000000000001",
+    "group": "a202000000000113",
+    "page": "",
+    "ui": "",
+    "name": "Quạt",
+    "order": 1,
+    "width": "12",
+    "height": "0",
+    "head": "",
+    "format": "<template><section class=\"pet-hotel\">\n<h2>Điều khiển quạt</h2>\n<p>Trạng thái cập nhật từ phản hồi của ESP32.</p>\n<div class=\"hotel-grid two\">\n  <article v-for=\"id in [1,2]\" :key=\"id\" class=\"panel\">\n    <h3>Chuồng {{ id }}</h3>\n    <label class=\"output-switch\">\n      <span>{{ ready(id) ? (data.cages[id].fan ? 'Đang bật' : 'Đang tắt') : 'Chờ kết nối hoặc dữ liệu' }}</span>\n      <input type=\"checkbox\" role=\"switch\" :aria-label=\"'quạt chuồng '+id\"\n             :checked=\"ready(id) && data.cages[id].fan === true\" :disabled=\"!ready(id)\"\n             @change=\"switchOutput($event,id,'fan')\">\n    </label>\n  </article>\n</div>\n</section></template>\n<script>\nexport default {\n  data() {\n    return {\n      controls: [{key:'fan',label:'Quạt'}, {key:'light',label:'Đèn'}],\n      metrics: [\n        {key:'temperature',label:'Nhiệt độ',unit:'°C',max:60,color:'#b64d31'},\n        {key:'humidity',label:'Độ ẩm',unit:'%RH',max:100,color:'#2866a3'},\n        {key:'mq_raw',label:'MQ',unit:'ADC',max:4095,color:'#407357'}\n      ]\n    }\n  },\n  computed: {\n    data() { return this.msg?.payload || {} },\n    firstTime() { return this.time(this.data.samples?.[0]?.t) },\n    lastTime() { const a = this.data.samples || []; return this.time(a[a.length - 1]?.t) },\n    feedEvents() { return (this.data.events || []).filter(entry => entry.text.includes('xả thức ăn')) },\n    airEvents() { return (this.data.events || []).filter(entry => entry.text.startsWith('MQ ')) },\n    airStatus() {\n      const e = this.data.env\n      if (!this.data.online || !e) return 'Đang chờ dữ liệu môi trường'\n      if (!e.mq_ready) return 'MQ đang làm nóng'\n      if (!e.mq_alert_enabled) return 'MQ đang ghi ADC thô · Chưa cài ngưỡng cảnh báo'\n      return e.mq_alarm ? 'MQ vượt ngưỡng · Kiểm tra và vệ sinh khu vực chung' : 'MQ dưới ngưỡng đã cài'\n    }\n  },\n  methods: {\n    ready(id) { return !!(this.data.online && this.data.cages?.[id]?.fresh) },\n    feed(id, value) { this.send({payload:{cage:id, device:'feed', value}}) },\n    gaugePercent(metric) {\n      const n = this.data.env?.[metric.key]\n      return Number.isFinite(n) ? Math.max(0, Math.min(100, 100*n/metric.max)) : 0\n    },\n    status(id) {\n      const cage = this.data.cages?.[id]\n      if (!this.data.online || !cage?.fresh) return {color:'unknown',label:'Chưa có trạng thái mới'}\n      if (this.data.env?.mq_alarm) return {color:'warning',label:'Kiểm tra môi trường chung'}\n      if (cage.occupied === true) return {color:'occupied',label:'Có thú cưng'}\n      if (cage.occupied === false) return {color:'empty',label:'Trống'}\n      return {color:'unknown',label:'HC-SR04 chưa có phép đo hợp lệ'}\n    },\n    feedText(cage) {\n      if (!this.data.online || !cage?.fresh) return 'Đang chờ trạng thái máng'\n      if (cage.feeding) return 'Đang mở máng'\n      return cage.near_bowl ? 'IR phát hiện vật gần máng' : 'Máng đang đóng'\n    },\n    time(t) { return Number.isFinite(t) ? new Date(t).toLocaleTimeString('vi-VN') : '' },\n    formatReading(n, unit) { return Number.isFinite(n) ? n.toLocaleString('vi-VN', {maximumFractionDigits:1}) + ' ' + unit : '—' },\n    switchOutput(event, id, key) {\n      const on = event.target.checked\n      event.target.checked = this.data.cages?.[id]?.[key] === true\n      this.send({payload:{cage:id, device:key, value:Number(on)}})\n    },\n    lines(metric) {\n      const samples = this.data.samples || []\n      if (!samples.length) return []\n      const start = samples[0].t\n      const end = samples[samples.length - 1].t\n      const segments = []\n      let points = []\n      let previousTime\n      for (const row of samples) {\n        const value = row[metric.key]\n        if (!Number.isFinite(value) || (previousTime && row.t - previousTime > 15000)) {\n          if (points.length) segments.push(points.join(' '))\n          points = []\n        }\n        if (Number.isFinite(value)) {\n          const x = 36 + 238 * (row.t - start) / Math.max(1, end - start)\n          const y = 82 - 72 * Math.max(0, Math.min(value, metric.max)) / metric.max\n          points.push(x.toFixed(1) + ',' + y.toFixed(1))\n        }\n        previousTime = row.t\n      }\n      if (points.length) segments.push(points.join(' '))\n      return segments\n    },\n    downloadCsv() {\n      const rows = ['timestamp_iso,temperature_c,humidity_rh,mq_raw']\n      for (const row of this.data.samples || []) {\n        rows.push([new Date(row.t).toISOString(), row.temperature ?? '', row.humidity ?? '', row.mq_raw ?? ''].join(','))\n      }\n      const url = URL.createObjectURL(new Blob([rows.join('\\n')], {type:'text/csv;charset=utf-8'}))\n      const anchor = document.createElement('a')\n      anchor.href = url\n      anchor.download = 'pet-hotel-env.csv'\n      anchor.click()\n      setTimeout(() => URL.revokeObjectURL(url), 1000)\n    }\n  }\n}\n</script>\n<style>\n.pet-hotel {display:grid;gap:16px;padding:clamp(12px,2vw,26px);color:#233732}\n.pet-hotel h2 {font-size:clamp(1.4rem,3vw,2rem);line-height:1.2;margin-bottom:4px}\n.pet-hotel h3 {font-size:1.03rem;margin-bottom:8px}\n.pet-hotel p {color:#475e56}\n.pet-hotel .intro,.pet-hotel .headline {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}\n.pet-hotel .intro {padding:22px;background:#e3f0ea;border:1px solid #cde2d9;border-radius:12px}\n.pet-hotel .connection {display:inline-block;background:#f8e9e7;color:#94382f;border-radius:30px;padding:6px 12px;font-weight:650}\n.pet-hotel .connection.on {background:#d7eee1;color:#155a40}\n.pet-hotel .hotel-grid {display:grid;gap:14px}\n.pet-hotel .two {grid-template-columns:repeat(2,minmax(0,1fr))}\n.pet-hotel .three {grid-template-columns:repeat(3,minmax(0,1fr))}\n.pet-hotel .panel {border:1px solid #dbe8e3;border-radius:10px;background:#fff;padding:16px;min-width:0}\n.pet-hotel .cage {border-left:5px solid #829894}\n.pet-hotel .cage.empty {background:#f2faf3;border-left-color:#388052}\n.pet-hotel .cage.occupied {background:#fff4f1;border-left-color:#b84e41}\n.pet-hotel .cage.warning {background:#fff6df;border-left-color:#b38b19}\n.pet-hotel .shortcut {font-weight:650;color:#185b4a;text-decoration:none}\n.pet-hotel .shortcut:hover {background:#e3f0ea}\n.pet-hotel .gauge {text-align:center}\n.pet-hotel .gauge svg {display:block;width:min(100%,210px);margin:auto}\n.pet-hotel .trend {display:block;width:100%;height:auto}\n.pet-hotel svg text {font-size:9px;fill:#475e56}\n.pet-hotel svg .gauge-value {font-size:18px;font-weight:700;fill:#233732}\n.pet-hotel .actions,.pet-hotel .output-switch {display:flex;gap:10px;align-items:center;margin-top:12px}\n.pet-hotel .output-switch {justify-content:space-between}\n.pet-hotel .output-switch input {accent-color:#1d6154;width:22px;height:22px}\n.pet-hotel .action {width:max-content;padding:7px 13px;border-radius:6px;background:#1d6154;color:#fff;border:1px solid #1d6154}\n.pet-hotel .action.outline {background:#fff;color:#1d6154}\n.pet-hotel .action:disabled {opacity:.48;cursor:not-allowed}\n.pet-hotel .events {padding-left:20px;max-height:220px;overflow:auto}\n@media(max-width:850px){.pet-hotel .three {grid-template-columns:repeat(2,minmax(0,1fr))}}\n@media(max-width:560px){.pet-hotel .two,.pet-hotel .three {grid-template-columns:1fr}}\n</style>\n",
+    "storeOutMessages": false,
+    "passthru": false,
+    "resendOnRefresh": false,
+    "templateScope": "local",
+    "className": "",
+    "x": 705,
+    "y": 280,
+    "wires": [
+      [
+        "a202000000000014"
+      ]
+    ]
+  },
+  {
+    "id": "a202000000000117",
+    "type": "ui-template",
+    "z": "a202000000000001",
+    "group": "a202000000000116",
+    "page": "",
+    "ui": "",
+    "name": "FOOD",
+    "order": 1,
+    "width": "12",
+    "height": "0",
+    "head": "",
+    "format": "<template><section class=\"pet-hotel\">\n<h2>Máng thức ăn</h2><p>Cho ăn mở máng 1,5 giây. Ngừng đóng sớm chu kỳ đang chạy.</p>\n<div class=\"hotel-grid two\">\n  <article v-for=\"id in [1,2]\" :key=\"id\" class=\"panel cage\" :class=\"status(id).color\">\n    <h3>Chuồng {{ id }}</h3><strong>{{ status(id).label }}</strong>\n    <p>{{ feedText(data.cages?.[id]) }}</p>\n    <p>Chu kỳ hoàn tất · {{ formatReading(data.cages?.[id]?.feed_count, 'lần') }}</p>\n    <p v-if=\"ready(id) && data.cages[id].manual_feed !== true\">Điều khiển máng chưa được bật trên ESP32.</p>\n    <p v-else-if=\"ready(id) && !data.cages[id].feeding && data.cages[id].feed_ready === false\">Đang chờ hết cooldown.</p>\n    <div class=\"actions\">\n      <button class=\"action\" :disabled=\"!ready(id) || data.cages[id].feed_ready !== true\" @click=\"feed(id,1)\">Cho ăn</button>\n      <button class=\"action outline\" :disabled=\"!ready(id) || data.cages[id].manual_feed !== true || !data.cages[id].feeding\" @click=\"feed(id,0)\">Ngừng</button>\n    </div>\n  </article>\n</div>\n<h3>Nhật ký cho ăn</h3>\n<ul v-if=\"feedEvents.length\" class=\"events\">\n  <li v-for=\"entry in feedEvents\" :key=\"entry.id\">{{ time(entry.t) }} · {{ entry.text }}</li>\n</ul>\n<p v-else>Chưa có chu kỳ cho ăn hoàn tất.</p>\n</section></template>\n<script>\nexport default {\n  data() {\n    return {\n      controls: [{key:'fan',label:'Quạt'}, {key:'light',label:'Đèn'}],\n      metrics: [\n        {key:'temperature',label:'Nhiệt độ',unit:'°C',max:60,color:'#b64d31'},\n        {key:'humidity',label:'Độ ẩm',unit:'%RH',max:100,color:'#2866a3'},\n        {key:'mq_raw',label:'MQ',unit:'ADC',max:4095,color:'#407357'}\n      ]\n    }\n  },\n  computed: {\n    data() { return this.msg?.payload || {} },\n    firstTime() { return this.time(this.data.samples?.[0]?.t) },\n    lastTime() { const a = this.data.samples || []; return this.time(a[a.length - 1]?.t) },\n    feedEvents() { return (this.data.events || []).filter(entry => entry.text.includes('xả thức ăn')) },\n    airEvents() { return (this.data.events || []).filter(entry => entry.text.startsWith('MQ ')) },\n    airStatus() {\n      const e = this.data.env\n      if (!this.data.online || !e) return 'Đang chờ dữ liệu môi trường'\n      if (!e.mq_ready) return 'MQ đang làm nóng'\n      if (!e.mq_alert_enabled) return 'MQ đang ghi ADC thô · Chưa cài ngưỡng cảnh báo'\n      return e.mq_alarm ? 'MQ vượt ngưỡng · Kiểm tra và vệ sinh khu vực chung' : 'MQ dưới ngưỡng đã cài'\n    }\n  },\n  methods: {\n    ready(id) { return !!(this.data.online && this.data.cages?.[id]?.fresh) },\n    feed(id, value) { this.send({payload:{cage:id, device:'feed', value}}) },\n    gaugePercent(metric) {\n      const n = this.data.env?.[metric.key]\n      return Number.isFinite(n) ? Math.max(0, Math.min(100, 100*n/metric.max)) : 0\n    },\n    status(id) {\n      const cage = this.data.cages?.[id]\n      if (!this.data.online || !cage?.fresh) return {color:'unknown',label:'Chưa có trạng thái mới'}\n      if (this.data.env?.mq_alarm) return {color:'warning',label:'Kiểm tra môi trường chung'}\n      if (cage.occupied === true) return {color:'occupied',label:'Có thú cưng'}\n      if (cage.occupied === false) return {color:'empty',label:'Trống'}\n      return {color:'unknown',label:'HC-SR04 chưa có phép đo hợp lệ'}\n    },\n    feedText(cage) {\n      if (!this.data.online || !cage?.fresh) return 'Đang chờ trạng thái máng'\n      if (cage.feeding) return 'Đang mở máng'\n      return cage.near_bowl ? 'IR phát hiện vật gần máng' : 'Máng đang đóng'\n    },\n    time(t) { return Number.isFinite(t) ? new Date(t).toLocaleTimeString('vi-VN') : '' },\n    formatReading(n, unit) { return Number.isFinite(n) ? n.toLocaleString('vi-VN', {maximumFractionDigits:1}) + ' ' + unit : '—' },\n    switchOutput(event, id, key) {\n      const on = event.target.checked\n      event.target.checked = this.data.cages?.[id]?.[key] === true\n      this.send({payload:{cage:id, device:key, value:Number(on)}})\n    },\n    lines(metric) {\n      const samples = this.data.samples || []\n      if (!samples.length) return []\n      const start = samples[0].t\n      const end = samples[samples.length - 1].t\n      const segments = []\n      let points = []\n      let previousTime\n      for (const row of samples) {\n        const value = row[metric.key]\n        if (!Number.isFinite(value) || (previousTime && row.t - previousTime > 15000)) {\n          if (points.length) segments.push(points.join(' '))\n          points = []\n        }\n        if (Number.isFinite(value)) {\n          const x = 36 + 238 * (row.t - start) / Math.max(1, end - start)\n          const y = 82 - 72 * Math.max(0, Math.min(value, metric.max)) / metric.max\n          points.push(x.toFixed(1) + ',' + y.toFixed(1))\n        }\n        previousTime = row.t\n      }\n      if (points.length) segments.push(points.join(' '))\n      return segments\n    },\n    downloadCsv() {\n      const rows = ['timestamp_iso,temperature_c,humidity_rh,mq_raw']\n      for (const row of this.data.samples || []) {\n        rows.push([new Date(row.t).toISOString(), row.temperature ?? '', row.humidity ?? '', row.mq_raw ?? ''].join(','))\n      }\n      const url = URL.createObjectURL(new Blob([rows.join('\\n')], {type:'text/csv;charset=utf-8'}))\n      const anchor = document.createElement('a')\n      anchor.href = url\n      anchor.download = 'pet-hotel-env.csv'\n      anchor.click()\n      setTimeout(() => URL.revokeObjectURL(url), 1000)\n    }\n  }\n}\n</script>\n<style>\n.pet-hotel {display:grid;gap:16px;padding:clamp(12px,2vw,26px);color:#233732}\n.pet-hotel h2 {font-size:clamp(1.4rem,3vw,2rem);line-height:1.2;margin-bottom:4px}\n.pet-hotel h3 {font-size:1.03rem;margin-bottom:8px}\n.pet-hotel p {color:#475e56}\n.pet-hotel .intro,.pet-hotel .headline {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}\n.pet-hotel .intro {padding:22px;background:#e3f0ea;border:1px solid #cde2d9;border-radius:12px}\n.pet-hotel .connection {display:inline-block;background:#f8e9e7;color:#94382f;border-radius:30px;padding:6px 12px;font-weight:650}\n.pet-hotel .connection.on {background:#d7eee1;color:#155a40}\n.pet-hotel .hotel-grid {display:grid;gap:14px}\n.pet-hotel .two {grid-template-columns:repeat(2,minmax(0,1fr))}\n.pet-hotel .three {grid-template-columns:repeat(3,minmax(0,1fr))}\n.pet-hotel .panel {border:1px solid #dbe8e3;border-radius:10px;background:#fff;padding:16px;min-width:0}\n.pet-hotel .cage {border-left:5px solid #829894}\n.pet-hotel .cage.empty {background:#f2faf3;border-left-color:#388052}\n.pet-hotel .cage.occupied {background:#fff4f1;border-left-color:#b84e41}\n.pet-hotel .cage.warning {background:#fff6df;border-left-color:#b38b19}\n.pet-hotel .shortcut {font-weight:650;color:#185b4a;text-decoration:none}\n.pet-hotel .shortcut:hover {background:#e3f0ea}\n.pet-hotel .gauge {text-align:center}\n.pet-hotel .gauge svg {display:block;width:min(100%,210px);margin:auto}\n.pet-hotel .trend {display:block;width:100%;height:auto}\n.pet-hotel svg text {font-size:9px;fill:#475e56}\n.pet-hotel svg .gauge-value {font-size:18px;font-weight:700;fill:#233732}\n.pet-hotel .actions,.pet-hotel .output-switch {display:flex;gap:10px;align-items:center;margin-top:12px}\n.pet-hotel .output-switch {justify-content:space-between}\n.pet-hotel .output-switch input {accent-color:#1d6154;width:22px;height:22px}\n.pet-hotel .action {width:max-content;padding:7px 13px;border-radius:6px;background:#1d6154;color:#fff;border:1px solid #1d6154}\n.pet-hotel .action.outline {background:#fff;color:#1d6154}\n.pet-hotel .action:disabled {opacity:.48;cursor:not-allowed}\n.pet-hotel .events {padding-left:20px;max-height:220px;overflow:auto}\n@media(max-width:850px){.pet-hotel .three {grid-template-columns:repeat(2,minmax(0,1fr))}}\n@media(max-width:560px){.pet-hotel .two,.pet-hotel .three {grid-template-columns:1fr}}\n</style>\n",
+    "storeOutMessages": false,
+    "passthru": false,
+    "resendOnRefresh": false,
+    "templateScope": "local",
+    "className": "",
+    "x": 705,
+    "y": 340,
+    "wires": [
+      [
+        "a202000000000014"
+      ]
+    ]
+  },
+  {
+    "id": "a201000000000002",
+    "type": "mqtt-broker",
+    "name": "Pet Hotel · MQTT TLS",
+    "broker": "${PET_HOTEL_MQTT_HOST}",
+    "port": "8883",
+    "clientid": "",
+    "autoConnect": true,
+    "usetls": true,
+    "tls": "a201000000000003",
+    "protocolVersion": "4",
+    "keepalive": "30",
+    "cleansession": true,
+    "autoUnsubscribe": true,
+    "birthTopic": "",
+    "birthQos": "0",
+    "birthPayload": "",
+    "closeTopic": "",
+    "closeQos": "0",
+    "closePayload": "",
+    "willTopic": "",
+    "willQos": "0",
+    "willPayload": ""
+  },
+  {
+    "id": "a201000000000003",
+    "type": "tls-config",
+    "name": "CA · DigiCert Global Root G2",
+    "certType": "files",
+    "cert": "",
+    "key": "",
+    "ca": "../SourceCode/certs/broker-ca.pem",
+    "certname": "",
+    "keyname": "",
+    "caname": "",
+    "servername": "${PET_HOTEL_MQTT_HOST}",
+    "verifyservercert": true,
+    "alpnprotocol": ""
+  }
+]
