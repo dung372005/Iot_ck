@@ -136,11 +136,9 @@ Mô hình gồm hai chuồng độc lập để trình diễn giám sát hiện 
 
 **Hình 10.** Mô hình hai chuồng với cảm biến, quạt và cơ cấu xả thức ăn.
 
-<img src="https://github.com/user-attachments/assets/455dc5fe-44a0-42d6-9e83-1c1e5f0b2e43"
-     alt="Mạch điều khiển ESP32 trên breadboard"
-     width="380" />
+![Sơ đồ đi dây và kết nối hệ thống Pet Hotel](https://github.com/user-attachments/assets/455dc5fe-44a0-42d6-9e83-1c1e5f0b2e43)
 
-**Hình 11.** Sơ đồ và cách kết nối.
+**Hình 11.** Sơ đồ đi dây và kết nối các linh kiện trong hệ thống Pet Hotel.
 
 #### 9.2. Giám sát trạng thái và môi trường
 
