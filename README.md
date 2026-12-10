@@ -197,4 +197,4 @@ Dự án đã xây dựng mô hình quản lý hai chuồng và tích hợp ESP3
 5. [NewPing Library](https://bitbucket.org/teckel12/arduino-new-ping/wiki/Home) - Thư viện hỗ trợ non-blocking cho cảm biến siêu âm.
 
 ### 12. Video demo
-**Video demo
+[![Demo Video](https://img.youtube.com/vi/BQTF7uGNo7g/hqdefault.jpg)](https://www.youtube.com/watch?v=BQTF7uGNo7g)
