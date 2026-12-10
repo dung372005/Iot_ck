@@ -136,7 +136,9 @@ Mô hình gồm hai chuồng độc lập để trình diễn giám sát hiện 
 
 **Hình 10.** Mô hình hai chuồng với cảm biến, quạt và cơ cấu xả thức ăn.
 
-<img src="https://github.com/user-attachments/assets/455dc5fe-44a0-42d6-9e83-1c1e5f0b2e43" alt="Mạch điều khiển ESP32 trên breadboard" width="400" />
+<img src="https://github.com/user-attachments/assets/455dc5fe-44a0-42d6-9e83-1c1e5f0b2e43"
+     alt="Mạch điều khiển ESP32 trên breadboard"
+     width="380" />
 
 **Hình 11.** Sơ đồ và cách kết nối.
 
@@ -197,4 +199,4 @@ Dự án đã xây dựng mô hình quản lý hai chuồng và tích hợp ESP3
 5. [NewPing Library](https://bitbucket.org/teckel12/arduino-new-ping/wiki/Home) - Thư viện hỗ trợ non-blocking cho cảm biến siêu âm.
 
 ### 12. Video demo
-**Video demno
+**Video demo
